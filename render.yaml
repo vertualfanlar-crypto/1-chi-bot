@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: reklama-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: SUPER_ADMIN_IDS
+        sync: false
+      - key: DEFAULT_TARIFFS
+        value: "1:20000,15:50000"
