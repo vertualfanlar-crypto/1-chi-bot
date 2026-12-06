@@ -1,3 +1,5 @@
 .env
-bot.db
+*.db
+*.db-*
 __pycache__/
+.venv/
